@@ -1,0 +1,81 @@
+new_claim:
+  extend_method: "character_based"
+  extend_distance:
+    top: 1
+    bottom: 1
+    left: 2.5
+    right: 0
+  character_count: 4
+further_claim:
+  extend_method: "character_based"
+  extend_distance:
+    top: 1
+    bottom: 1
+    left: 2.5
+    right: 0
+  character_count: 4
+hospital_reimbursement:
+  extend_method: "character_based"
+  extend_distance:
+    top: 0.75
+    bottom: 1
+    left: 2
+    right: 0
+  character_count: 6
+hospital_cash:
+  extend_method: "character_based"
+  extend_distance:
+    top: 0.75
+    bottom: 1
+    left: 2
+    right: 0
+  character_count: 6
+weekly_indemnity:
+  extend_method: "character_based"
+  extend_distance:
+    top: 0.75
+    bottom: 1
+    left: 2
+    right: 0
+  character_count: 6
+medical_reimbursement:
+  extend_method: "character_based"
+  extend_distance:
+    top: 0.75
+    bottom: 1
+    left: 2
+    right: 0
+  character_count: 6
+consultant_or_broker:
+  extend_method: "character_based"
+  extend_distance:
+    top: 1
+    bottom: 1
+    left: 2.5
+    right: 0
+  character_count: 7
+policy_owner:
+  extend_method: "character_based"
+  extend_distance:
+    top: 1
+    bottom: 1
+    left: 2.5
+    right: 0
+  character_count: 5
+faster_payment_service:
+  extend_method: "character_based"
+  extend_distance:
+    top: 1
+    bottom: 1
+    left: 2.5
+    right: 0
+  character_count: 6
+cheque:
+  extend_method: "character_based"
+  extend_distance:
+    top: 1
+    bottom: 1
+    left: 2.5
+    right: 0
+  character_count: 2
+

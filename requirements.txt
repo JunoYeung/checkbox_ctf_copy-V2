@@ -1,0 +1,35 @@
+# FastAPI and web server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Data validation and configuration
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Redis
+redis[hiredis]>=5.0.0
+
+# Google Cloud services
+google-cloud-documentai>=2.20.0
+google-cloud-storage>=2.10.0
+google-api-core>=2.11.0
+
+# Google Gemini AI
+google-genai>=0.2.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Configuration files
+PyYAML>=6.0
+
+# File type detection
+filetype>=1.2.0
+
+# Logging
+loguru>=0.7.0
+

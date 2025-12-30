@@ -1,0 +1,32 @@
+claim_form_schema:
+  - name: new_claim
+    value_type: string
+    occurrence_type: REQUIRED_ONCE
+  - name: further_claim
+    value_type: string
+    occurrence_type: REQUIRED_ONCE
+  - name: hospital_reimbursement
+    value_type: string
+    occurrence_type: REQUIRED_ONCE
+  - name: hospital_cash
+    value_type: string
+    occurrence_type: REQUIRED_ONCE
+  - name: weekly_indemnity
+    value_type: string
+    occurrence_type: REQUIRED_ONCE
+  - name: medical_reimbursement
+    value_type: string
+    occurrence_type: REQUIRED_ONCE
+  - name: consultant_or_broker
+    value_type: string
+    occurrence_type: OPTIONAL_ONCE
+  - name: policy_owner
+    value_type: string
+    occurrence_type: OPTIONAL_ONCE
+  - name: faster_payment_service
+    value_type: string
+    occurrence_type: OPTIONAL_ONCE
+  - name: cheque
+    value_type: string
+    occurrence_type: OPTIONAL_ONCE
+
